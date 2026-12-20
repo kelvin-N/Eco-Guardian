@@ -66,6 +66,14 @@ export function TermsPage() {
           not professional advice.
         </p>
       </Section>
+      <Section title="Contact">
+        <p>
+          Questions about these terms can be sent to{" "}
+          <a className="font-semibold text-emerald-700 underline dark:text-emerald-400" href="mailto:nkelvin781@gmail.com">
+            nkelvin781@gmail.com
+          </a>.
+        </p>
+      </Section>
     </LegalLayout>
   );
 }
@@ -105,8 +113,18 @@ export function PrivacyPage() {
       <Section title="Your choices">
         <p>
           You may update profile details, configure some preferences, delete eligible account
-          content, and request access or deletion by using the contact process published with
-          this policy.
+          content, and request access or deletion by contacting{" "}
+          <a className="font-semibold text-emerald-700 underline dark:text-emerald-400" href="mailto:nkelvin781@gmail.com">
+            nkelvin781@gmail.com
+          </a>.
+        </p>
+      </Section>
+      <Section title="Privacy contact">
+        <p>
+          For privacy questions or requests, email{" "}
+          <a className="font-semibold text-emerald-700 underline dark:text-emerald-400" href="mailto:nkelvin781@gmail.com">
+            nkelvin781@gmail.com
+          </a>.
         </p>
       </Section>
     </LegalLayout>
@@ -135,8 +153,11 @@ export function CopyrightPage() {
       <Section title="Reporting infringement">
         <p>
           Copyright notices may include the claimed work, the infringing location, your contact
-          details, a good-faith statement, an authority statement, and a signature. Publish a
-          monitored contact address before accepting public notices.
+          details, a good-faith statement, an authority statement, and a signature. Send notices
+          to{" "}
+          <a className="font-semibold text-emerald-700 underline dark:text-emerald-400" href="mailto:nkelvin781@gmail.com">
+            nkelvin781@gmail.com
+          </a>.
         </p>
       </Section>
       <Section title="Repeat infringement">
