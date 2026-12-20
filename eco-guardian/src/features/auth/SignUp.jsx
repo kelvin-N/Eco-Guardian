@@ -228,13 +228,13 @@ export default function Signup() {
             {/* Terms */}
             <p className="text-xs eco-text-subtle text-center">
               By signing up, you agree to our{" "}
-              <a href="#terms" className="text-eco-600 dark:text-eco-400 hover:underline">
+              <Link to="/terms" className="text-eco-600 dark:text-eco-400 hover:underline">
                 Terms of Service
-              </a>{" "}
+              </Link>{" "}
               and{" "}
-              <a href="#privacy" className="text-eco-600 dark:text-eco-400 hover:underline">
+              <Link to="/privacy" className="text-eco-600 dark:text-eco-400 hover:underline">
                 Privacy Policy
-              </a>
+              </Link>
             </p>
           </form>
         </Card>

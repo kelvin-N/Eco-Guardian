@@ -24,6 +24,7 @@ import Organizations from "./features/organizations/Organizations";
 import CommunityChallenges from "./features/challenges/CommunityChallenges";
 import LandingPage from "./features/landing/LandingPage";
 import CommunityBlog from "./features/blog/CommunityBlog";
+import { CopyrightPage, PrivacyPage, TermsPage } from "./features/legal/LegalPages";
 import { useAuth } from "./context/AuthContext";
 
 // -------------------------------
@@ -72,6 +73,9 @@ export default function App() {
 
             {/* PUBLIC LANDING PAGE */}
             <Route path="/" element={<LandingPage />} />
+            <Route path="/terms" element={<TermsPage />} />
+            <Route path="/privacy" element={<PrivacyPage />} />
+            <Route path="/copyright" element={<CopyrightPage />} />
 
             {/* AUTH */}
             <Route

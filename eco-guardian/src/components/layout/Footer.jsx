@@ -79,6 +79,17 @@ export default function Footer() {
           <p className="eco-text-subtle text-center md:text-left">
             © {currentYear} Eco-Guardian. All rights reserved.
           </p>
+          <nav className="flex flex-wrap justify-center gap-5 text-sm" aria-label="Legal">
+            <Link to="/terms" className="eco-text-muted hover:text-eco-600 dark:hover:text-eco-400">
+              Terms
+            </Link>
+            <Link to="/privacy" className="eco-text-muted hover:text-eco-600 dark:hover:text-eco-400">
+              Privacy
+            </Link>
+            <Link to="/copyright" className="eco-text-muted hover:text-eco-600 dark:hover:text-eco-400">
+              Copyright
+            </Link>
+          </nav>
         </div>
       </div>
     </footer>

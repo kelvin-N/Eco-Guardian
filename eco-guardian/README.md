@@ -18,8 +18,8 @@ Eco-Guardian is a Web application designed to encourage sustainable living by tr
 
 ## 🛠️ Tech Stack
 
-- React web aplication
-- TypeScript
+- React web application
+- JavaScript and JSX
 - Firebase Authentication
 - Firebase Firestore
 

@@ -366,7 +366,12 @@ export default function LandingPage() {
           <Link to="/" className="font-extrabold text-emerald-800 dark:text-emerald-300">
             🌍 Eco-Guardian
           </Link>
-          <p>© {new Date().getFullYear()} Eco-Guardian. Small steps matter.</p>
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            <p>© {new Date().getFullYear()} Eco-Guardian. Small steps matter.</p>
+            <Link to="/terms" className="hover:text-emerald-700 dark:hover:text-emerald-300">Terms</Link>
+            <Link to="/privacy" className="hover:text-emerald-700 dark:hover:text-emerald-300">Privacy</Link>
+            <Link to="/copyright" className="hover:text-emerald-700 dark:hover:text-emerald-300">Copyright</Link>
+          </div>
           {!currentUser && (
             <Link to="/login" className="font-semibold hover:text-emerald-700 dark:hover:text-emerald-300">
               Sign in
